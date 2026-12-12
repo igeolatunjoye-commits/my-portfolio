@@ -343,6 +343,13 @@
   .cert p{margin:0; font-size:0.84rem; color:#D7DED9; line-height:1.4;}
   @media (max-width:760px){ .cert-wall{grid-template-columns:repeat(2,1fr);} }
 
+  .credential-groups{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .credential-groups .cert{text-align:left;padding:24px;}
+  .credential-groups .ring{margin:0 0 14px;}
+  .credential-groups h3{color:var(--chalk);margin:0 0 12px;font-size:1.15rem;}
+  .credential-groups ul{color:#D7DED9;padding-left:18px;margin:0;font-size:0.9rem;line-height:1.6;}
+  .credential-groups li+li{margin-top:6px;}
+  @media(max-width:600px){.credential-groups{grid-template-columns:1fr;}}
   /* ===== CONTACT / FOOTER ===== */
   .contact{
     padding:90px 0 60px; text-align:left;
@@ -390,6 +397,10 @@ section[id]{scroll-margin-top:85px;}
 .philosophy h3{font-family:'Fraunces',serif;margin:0 0 10px;}.philosophy p{margin:0;color:var(--slate);}
 @media(max-width:1050px){.nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:18px 28px;gap:14px;display:none;border-bottom:1px solid var(--line-light);max-height:75vh;overflow:auto;}.nav-links.open{display:flex;}.menu-btn{display:flex;}.nav-cta{display:none;}.mobile-cta{display:block;}}
 @media(max-width:760px){.hero{padding:40px 0;}.hero-layout{grid-template-columns:1fr;gap:28px;}.hero-profile{max-width:400px;width:100%;margin:auto;}.hero-profile img{height:340px;max-height:85vw;}.margin-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.mstat{border-right:0;border-bottom:1px solid var(--line-light);padding-bottom:12px;}.hero h1{max-width:none;}}
+
+/* Portrait: show the complete original image without cropping. */
+.hero-profile img{display:block;width:100%;height:auto;max-height:350px;object-fit:contain;object-position:center;margin:0 auto;clip-path:none;}
+@media(max-width:760px){.hero-profile img{height:auto;max-height:340px;}}
 </style>
 </head>
 <body>
@@ -657,21 +668,16 @@ section[id]{scroll-margin-top:85px;}
     <div class="wrap" style="padding-top:0;">
       <div class="section-head reveal" style="color:var(--chalk);">
         <span class="eyebrow" style="color:var(--brass-soft);">credentials</span>
-        <h2 style="color:var(--chalk);">Certifications &amp; registration</h2>
-        <p style="color:#C7D3CA;">Ongoing professional development, mostly through the British Council, plus formal registration to teach.</p>
+        <h2 style="color:var(--chalk);">Professional credentials &amp; development</h2>
+        <p style="color:#C7D3CA;">Professional registration, teaching development, digital innovation and ongoing academic learning.</p>
       </div>
-      <div class="cert-wall reveal">
-        <div class="cert"><div class="ring">TRCN</div><p>Registered Teacher, Teachers Registration Council of Nigeria</p></div>
-        <div class="cert"><div class="ring">LM</div><p>Leadership Management, Certificate of Completion</p></div>
-        <div class="cert"><div class="ring">CP</div><p>Understanding Child Protection, British Council</p></div>
-        <div class="cert"><div class="ring">LP</div><p>Understanding Lesson Planning, British Council</p></div>
-        <div class="cert"><div class="ring">LM1</div><p>Understanding Lesson Management, British Council</p></div>
-        <div class="cert"><div class="ring">AfL</div><p>Engaging with Assessment for Learning, British Council</p></div>
-        <div class="cert"><div class="ring">CW</div><p>Engaging with Learner Technologies: Cyber Wellbeing</p></div>
-        <div class="cert"><div class="ring">PD</div><p>Engaging with Professional Development: Keeping Up to Date</p></div>
-        <div class="cert"><div class="ring">AI</div><p>AI Made Simple — 5-Day Practical AI Training, Steola Innovation &amp; Saffire Charity Foundation, August 2026</p></div>
-        <div class="cert"><div class="ring">CEI</div><p>Cybersmart Educators Initiative 2.0, Leviedu, 2026</p></div>
+      <div class="cert-wall reveal credential-groups">
+        <article class="cert"><div class="ring">TRCN</div><h3>Professional registration</h3><ul><li>Registered Teacher — Teachers Registration Council of Nigeria (TRCN), 2020</li><li>Leadership Management — Certificate of Completion</li></ul></article>
+        <article class="cert"><div class="ring">BC</div><h3>Teaching & pedagogy</h3><ul><li>British Council — Understanding Child Protection</li><li>Understanding Lesson Planning</li><li>Understanding Lesson Management</li><li>Engaging with Assessment for Learning</li><li>Engaging with Learner Technologies: Cyber Wellbeing</li><li>Engaging with Professional Development: Keeping Up to Date</li></ul></article>
+        <article class="cert"><div class="ring">ED</div><h3>Digital innovation</h3><ul><li>AI Made Simple — 5-Day Practical AI Training, Steola Innovation &amp; Saffire Charity Foundation, August 2026</li><li>Cybersmart Educators Initiative 2.0, Leviedu, 2026</li></ul></article>
+        <article class="cert"><div class="ring">BYU</div><h3>Academic development</h3><ul><li>BYU-Pathway Worldwide — PathwayConnect (ongoing)</li><li>Life Skills, Professional Skills and University Skills</li><li>Introduction to TESOL coursework (not a TEFL certification)</li></ul></article>
       </div>
+      <p style="color:#C7D3CA; margin-top:20px; font-size:0.85rem;">Certificate documents are not currently displayed.</p>
     </div>
   </section>
 
