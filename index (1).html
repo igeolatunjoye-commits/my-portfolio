@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olatunjoye Ige — Education Leader &amp; EdTech Researcher</title>
+<meta name="description" content="Olatunjoye Ige — Head of Schools at Mabest Academy and Mabest Elementary, English educator and educational technology researcher based in Akure, Nigeria.">
+<meta property="og:title" content="Olatunjoye Ige — Education Leader & EdTech Researcher">
+<meta property="og:description" content="Over 14 years in education, school leadership and digital learning innovation.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1C2E23;
+    --ink-soft:#284336;
+    --paper:#EEEFE2;
+    --paper-2:#E4E6D6;
+    --chalk:#F6F3E7;
+    --brass:#AD8A2E;
+    --brass-soft:#C9AF6F;
+    --brass-dark:#8A5F12; /* AA-compliant brass for text on light backgrounds */
+    --pen:#A03B2E;
+    --slate:#48544B;
+    --line-dark: rgba(246,243,231,0.16);
+    --line-light: rgba(28,46,35,0.14);
+    --max: 1080px;
+  }
+  *{box-sizing:border-box;}
+  section[id]{scroll-margin-top:90px;}
+  .subject a{color:var(--brass-dark);font-weight:600;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:'Caveat', cursive;
+    font-weight:700;
+    color:var(--pen);
+    font-size:1.35rem;
+    display:inline-block;
+    transform:rotate(-1.5deg);
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+
+  /* ===== Focus visibility ===== */
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--pen);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+
+  /* ===== NAV ===== */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(238,239,226,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line-light);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px; max-width:var(--max); margin:0 auto;
+  }
+  .brand{
+    font-family:'Fraunces', serif;
+    font-weight:700;
+    font-size:1.15rem;
+    letter-spacing:0.01em;
+    text-decoration:none;
+  }
+  .brand span{color:var(--pen);}
+  .nav-links{
+    display:flex; gap:15px; list-style:none; margin:0; padding:0;
+    font-size:0.92rem; font-weight:500;
+  }
+  .nav-links a{text-decoration:none; position:relative; padding-bottom:3px;}
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:2px;
+    background:var(--brass); transition:width 0.25s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{
+    background:var(--ink); color:var(--chalk); text-decoration:none;
+    padding:9px 18px; border-radius:3px; font-size:0.88rem; font-weight:600;
+    white-space:nowrap;
+  }
+  .menu-btn{
+    display:none; background:none; border:none; cursor:pointer;
+    flex-direction:column; gap:5px; padding:6px;
+  }
+  .menu-btn span{width:22px; height:2px; background:var(--ink);}
+  .mobile-cta{display:none;}
+
+  @media (max-width:1050px){
+    .nav-links{
+      position:absolute; top:100%; left:0; right:0;
+      flex-direction:column; background:var(--paper);
+      border-bottom:1px solid var(--line-light);
+      padding:18px 28px; gap:16px;
+      display:none;
+    }
+    .nav-links.open{display:flex;}
+    .menu-btn{display:flex;}
+    .nav-cta{display:none;}
+    .mobile-cta{display:block; margin-top:4px;}
+    .mobile-cta a{font-weight:700; color:var(--pen);}
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    padding:88px 0 96px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{position:relative;}
+  .hero-kicker{
+    display:flex; align-items:center; gap:10px; margin-bottom:28px;
+    font-family:'IBM Plex Mono', monospace; font-size:0.82rem;
+    color:var(--slate); text-transform:uppercase; letter-spacing:0.08em;
+  }
+  .hero-kicker .dot{width:7px; height:7px; border-radius:50%; background:var(--pen); display:inline-block;}
+  .hero h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:clamp(2.1rem, 4.6vw, 3.6rem);
+    line-height:1.14;
+    max-width:15ch;
+    margin:0 0 8px;
+    letter-spacing:-0.01em;
+  }
+  .mark{
+    text-decoration: underline;
+    text-decoration-color: var(--pen);
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 0.14em;
+    text-decoration-skip-ink: none;
+  }
+  .hero-note{
+    font-family:'Caveat', cursive; font-weight:700; color:var(--pen);
+    font-size:1.3rem; display:block; margin-top:6px; transform:rotate(-1deg);
+  }
+  .hero-lede{
+    max-width:56ch; font-size:1.12rem; color:var(--slate); margin:26px 0 34px;
+  }
+  .hero-actions{display:flex; gap:16px; flex-wrap:wrap; margin-bottom:56px;}
+  .btn-primary, .btn-ghost{
+    text-decoration:none; padding:13px 26px; border-radius:3px;
+    font-weight:600; font-size:0.95rem; display:inline-block;
+  }
+  .btn-primary{background:var(--ink); color:var(--chalk);}
+  .btn-primary:hover{background:var(--ink-soft);}
+  .btn-ghost{border:1.5px solid var(--ink); color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink); color:var(--chalk);}
+
+  .margin-stats{
+    display:flex; flex-wrap:wrap; gap:0; border-top:1px solid var(--line-light);
+    padding-top:28px;
+  }
+  .mstat{
+    flex:1 1 200px; padding:0 24px 0 0; margin-right:24px;
+    border-right:1px solid var(--line-light);
+  }
+  .mstat:last-child{border-right:none;}
+  .mstat b{
+    font-family:'Fraunces', serif; font-size:2.1rem; font-weight:600;
+    display:block; color:var(--ink);
+  }
+  .mstat span{font-size:0.85rem; color:var(--slate);}
+  @media (max-width:700px){
+    .mstat{border-right:none; padding-bottom:14px; margin-bottom:14px; border-bottom:1px solid var(--line-light); margin-right:0;}
+  }
+
+  /* ===== SECTION shared ===== */
+  section{padding:76px 0;}
+  .section-head{max-width:60ch; margin-bottom:48px;}
+  .section-head .eyebrow{margin-bottom:10px;}
+  .section-head h2{
+    font-family:'Fraunces', serif; font-weight:600; font-size:clamp(1.6rem,3vw,2.3rem);
+    margin:0 0 12px; letter-spacing:-0.01em;
+  }
+  .section-head p{color:var(--slate); margin:0; font-size:1.02rem;}
+
+  .dark{background:var(--ink); color:var(--chalk);}
+  .dark .section-head p{color:#C7D3CA;}
+  .dark .eyebrow{color:var(--brass-soft);}
+
+  /* ===== ABOUT ===== */
+  .about-grid{
+    display:grid; grid-template-columns:1.3fr 1fr; gap:56px; align-items:start;
+  }
+  .about-grid p{font-size:1.04rem; margin:0 0 18px; color:var(--ink-soft);}
+  .seal{
+    border:1.5px solid var(--line-light);
+    background:var(--chalk);
+    border-radius:6px;
+    padding:26px;
+  }
+  .seal-photo{
+    position:relative;
+    width:120px;
+    margin:-8px auto 22px;
+    transform:rotate(-2deg);
+    background:#fff;
+    padding:8px 8px 14px;
+    box-shadow:0 10px 22px rgba(28,46,35,0.16);
+    border:1px solid var(--line-light);
+  }
+  .seal-photo img{
+    width:100%;
+    display:block;
+    filter:grayscale(0.1) contrast(1.03);
+  }
+  .seal-photo .clip{
+    position:absolute; top:-9px; left:50%;
+    width:34px; height:14px;
+    background:var(--brass-soft);
+    border:1px solid var(--brass-dark);
+    border-radius:2px;
+    transform:translateX(-50%) rotate(-3deg);
+    box-shadow:0 2px 3px rgba(28,46,35,0.25);
+  }
+  .seal h3{
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem;
+    text-transform:uppercase; letter-spacing:0.08em; color:var(--slate);
+    margin:0 0 16px;
+  }
+  .seal ul{margin:0; padding:0; list-style:none;}
+  .seal li{
+    display:flex; justify-content:space-between; gap:10px;
+    padding:9px 0; border-bottom:1px solid var(--line-light);
+    font-size:0.94rem;
+  }
+  .seal li:last-child{border-bottom:none;}
+  .seal li span:first-child{color:var(--slate);}
+  .seal li span:last-child{font-weight:600; text-align:right;}
+  @media (max-width:800px){ .about-grid{grid-template-columns:1fr;} }
+
+  /* ===== JOURNEY / TIMELINE ===== */
+  .timeline{position:relative; margin-top:8px;}
+  .timeline::before{
+    content:''; position:absolute; left:88px; top:6px; bottom:6px; width:1.5px;
+    background:var(--line-light);
+  }
+  @media (max-width:640px){ .timeline::before{left:14px;} }
+  .tl-item{
+    display:grid; grid-template-columns:76px 1fr; gap:24px;
+    position:relative; padding:0 0 40px 0;
+  }
+  .tl-item:last-child{padding-bottom:4px;}
+  .tl-year{
+    font-family:'IBM Plex Mono', monospace; font-weight:500; font-size:0.88rem;
+    color:var(--slate); text-align:right; padding-top:3px;
+  }
+  .tl-dot{
+    position:absolute; left:82px; top:6px; width:11px; height:11px;
+    border-radius:50%; background:var(--paper); border:2px solid var(--brass);
+  }
+  @media (max-width:640px){
+    .tl-item{grid-template-columns:1fr; padding-left:34px;}
+    .tl-year{text-align:left; padding-top:0; margin-bottom:4px;}
+    .tl-dot{left:8px;}
+  }
+  .tl-item.current .tl-dot{background:var(--pen); border-color:var(--pen);}
+  .tl-body h4{
+    font-family:'Fraunces', serif; font-weight:600; font-size:1.15rem; margin:0 0 4px;
+  }
+  .tl-body .tl-org{color:var(--brass-dark); font-weight:600; font-size:0.92rem; margin-bottom:8px; display:block;}
+  .tl-body p{margin:0; color:var(--slate); font-size:0.97rem; max-width:60ch;}
+  .tl-tag{
+    display:inline-block; margin-top:10px; font-family:'IBM Plex Mono', monospace;
+    font-size:0.74rem; color:var(--pen); border:1px solid var(--pen);
+    padding:2px 8px; border-radius:20px;
+  }
+
+  /* ===== FOCUS GRID (timetable style) ===== */
+  .subjects{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:1px;
+    background:var(--line-light); border:1px solid var(--line-light);
+  }
+  .subject{
+    background:var(--paper); padding:30px 26px; min-height:170px;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .subject .period{
+    font-family:'IBM Plex Mono', monospace; font-size:0.72rem; color:var(--brass-dark);
+    text-transform:uppercase; letter-spacing:0.07em;
+  }
+  .subject h4{
+    font-family:'Fraunces', serif; font-weight:600; font-size:1.15rem; margin:14px 0 8px;
+  }
+  .subject p{margin:0; font-size:0.9rem; color:var(--slate);}
+  @media (max-width:800px){ .subjects{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:520px){ .subjects{grid-template-columns:1fr;} }
+
+  /* ===== RESEARCH SPOTLIGHT ===== */
+  .research-card{
+    display:grid; grid-template-columns:1fr 1.4fr; gap:0;
+    border:1px solid var(--line-dark); border-radius:8px; overflow:hidden;
+  }
+  .research-side{
+    background:var(--ink-soft); padding:40px 34px; display:flex; flex-direction:column; justify-content:center;
+  }
+  .research-side .eyebrow{color:var(--brass-soft); margin-bottom:14px;}
+  .research-side h3{font-family:'Fraunces', serif; font-weight:600; font-size:1.5rem; margin:0 0 10px; line-height:1.25;}
+  .research-side .status{
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--brass-soft);
+  }
+  .research-main{
+    background:var(--chalk); color:var(--ink); padding:40px 34px;
+  }
+  .research-main p{margin:0 0 16px; color:var(--ink-soft); font-size:1rem;}
+  .research-main ul{margin:18px 0 0; padding-left:20px;}
+  .research-main li{margin-bottom:8px; font-size:0.95rem; color:var(--slate);}
+  @media (max-width:760px){ .research-card{grid-template-columns:1fr;} }
+
+  /* ===== CERTIFICATIONS ===== */
+  .cert-wall{
+    display:grid; grid-template-columns:repeat(4, 1fr); gap:16px;
+  }
+  .cert{
+    border:1px solid var(--line-dark); border-radius:6px; padding:20px 16px;
+    text-align:center; background:rgba(246,243,231,0.03);
+  }
+  .cert .ring{
+    width:44px; height:44px; margin:0 auto 14px; border-radius:50%;
+    border:2px solid var(--brass-soft);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Fraunces', serif; font-weight:700; color:var(--brass-soft); font-size:0.95rem;
+  }
+  .cert p{margin:0; font-size:0.84rem; color:#D7DED9; line-height:1.4;}
+  @media (max-width:760px){ .cert-wall{grid-template-columns:repeat(2,1fr);} }
+
+  /* ===== CONTACT / FOOTER ===== */
+  .contact{
+    padding:90px 0 60px; text-align:left;
+  }
+  .contact h2{
+    font-family:'Fraunces', serif; font-weight:600; font-size:clamp(1.8rem,4vw,2.8rem);
+    max-width:16ch; margin:0 0 24px; line-height:1.2;
+  }
+  .contact-links{
+    display:flex; gap:16px; flex-wrap:wrap; margin-top:8px;
+  }
+  .clink{
+    text-decoration:none; border:1.5px solid var(--ink); padding:14px 24px;
+    border-radius:3px; font-weight:600; font-size:0.95rem;
+  }
+  .clink.primary{background:var(--ink); color:var(--chalk);}
+  .clink:hover{background:var(--ink); color:var(--chalk);}
+  footer{
+    border-top:1px solid var(--line-light); padding:26px 0; font-size:0.82rem; color:var(--slate);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+  }
+
+  /* reveal on scroll */
+  .reveal{opacity:1; transform:none; transition:opacity 0.6s ease, transform 0.6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+/* Responsive portfolio refresh */
+.hero{padding:64px 0 68px;}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:54px;align-items:center;margin-bottom:38px;}
+.hero h1{max-width:19ch;font-size:clamp(2.1rem,4.4vw,3.5rem);}
+.hero-kicker{font-size:.74rem;line-height:1.5;}
+.hero-actions{margin-bottom:0;gap:10px;}
+.hero-actions a{padding:11px 17px;}
+.hero-profile{margin:0;padding:20px;background:var(--chalk);border:1px solid var(--line-light);border-radius:8px;box-shadow:0 16px 40px rgba(28,46,35,.09);text-align:center;}
+.hero-profile img{width:100%;height:clamp(240px,30vw,350px);object-fit:cover;object-position:center 30%;border-radius:4px;}
+.hero-profile figcaption{padding:17px 4px 4px;}
+.hero-profile strong{display:block;font-family:'Fraunces',serif;font-size:1.4rem;line-height:1.25;}
+.hero-profile p{margin:8px 0 0;font-size:.88rem;color:var(--slate);}
+.hero-profile .profile-label{font-family:'IBM Plex Mono',monospace;color:var(--brass-dark);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;}
+.margin-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.mstat{margin:0;padding:0 12px 0 0;}
+nav{gap:18px;}.nav-links{gap:15px;font-size:.84rem;}.brand{white-space:nowrap;}
+section[id]{scroll-margin-top:85px;}
+.philosophy{margin-top:30px;padding:26px;border-left:3px solid var(--brass);background:var(--paper-2);}
+.philosophy h3{font-family:'Fraunces',serif;margin:0 0 10px;}.philosophy p{margin:0;color:var(--slate);}
+@media(max-width:1050px){.nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:18px 28px;gap:14px;display:none;border-bottom:1px solid var(--line-light);max-height:75vh;overflow:auto;}.nav-links.open{display:flex;}.menu-btn{display:flex;}.nav-cta{display:none;}.mobile-cta{display:block;}}
+@media(max-width:760px){.hero{padding:40px 0;}.hero-layout{grid-template-columns:1fr;gap:28px;}.hero-profile{max-width:400px;width:100%;margin:auto;}.hero-profile img{height:340px;max-height:85vw;}.margin-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.mstat{border-right:0;border-bottom:1px solid var(--line-light);padding-bottom:12px;}.hero h1{max-width:none;}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav>
+    <a href="#top" class="brand">Olatunjoye <span>Ige</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#focus">Focus</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#certifications">Credentials</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="mobile-cta"><a href="mailto:igeolatunjoye@gmail.com">Get in touch →</a></li>
+    </ul>
+    <a href="mailto:igeolatunjoye@gmail.com" class="nav-cta">Get in touch</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-layout"><div class="hero-copy"><div class="hero-kicker"><span class="dot"></span> Akure, Nigeria — Head of Schools, Mabest Academy &amp; Mabest Elementary</div>
+      <h1>Leading schools. <span class="mark">Transforming learning.</span></h1>
+      <span class="hero-note">teaching with purpose, innovating responsibly →</span>
+      <p class="hero-lede">I am an educational leader, practising English Language and Literature educator and Educational Technology researcher with over 14 years of professional experience. My work connects classroom teaching, student mentoring, teacher development and purposeful digital innovation.</p>
+      <div class="hero-actions">
+        <a href="#teaching" class="btn-primary">Explore my work</a>
+        <a href="https://www.linkedin.com/in/olatunjoye-ige" target="_blank" rel="noopener" class="btn-ghost">LinkedIn ↗</a>
+      </div>
+      </div>
+      <figure class="hero-profile">
+        <img src="olatunjoye-portrait.png" alt="Professional portrait of Ige Olatunjoye Emmanuel" fetchpriority="high">
+        <figcaption><span class="profile-label">Educator · Leader · Researcher</span><strong>Ige Olatunjoye Emmanuel</strong><p>Principal / Head of Schools<br>Mabest Academy &amp; Mabest Elementary</p></figcaption>
+      </figure></div>
+      <div class="margin-stats">
+        <div class="mstat"><b>800+</b><span>students across both schools</span></div>
+        <div class="mstat"><b>150</b><span>staff under academic leadership</span></div>
+        <div class="mstat"><b>TRCN</b><span>registered teacher</span></div>
+        <div class="mstat"><b>14+ yrs</b><span>experience in education</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid reveal">
+      <div>
+        <span class="eyebrow">the short version</span>
+        <h2 style="font-family:'Fraunces',serif; font-weight:600; font-size:clamp(1.6rem,3vw,2.1rem); margin:10px 0 20px;">From marking essays to building systems that make schools work.</h2>
+        <p>I started out teaching English Language and Literature — grammar, comprehension, the long grind of exam preparation for WAEC, NECO and IGCSE. That classroom work is still the lens I use for everything: policy, technology, and leadership only matter if they change what happens between a teacher and a student.</p>
+        <p>As Head of Schools at Mabest Academy and Mabest Elementary, I set academic and operational direction for a community of over 800 students and 150 staff — introducing structured CPD for teachers, strengthening mentorship, and pushing the school toward more deliberate use of data and digital tools.</p>
+        <p>I am pursuing a Master of Education in Educational Technology at the National Open University of Nigeria, researching the effect of digital learning platforms on secondary school students’ academic performance in English Language. Responsible AI in education remains a separate professional interest.</p>
+      </div>
+      <div class="seal">
+        <div class="seal-photo">
+          <img src="olatunjoye-portrait.png" alt="Portrait of Olatunjoye Ige">
+          <span class="clip" aria-hidden="true"></span>
+        </div>
+        <h3>At a glance</h3>
+        <ul>
+          <li><span>Current role</span><span>Head of Schools, Mabest Academy &amp; Mabest Elementary</span></li>
+          <li><span>Also teaching</span><span>IGCSE English &amp; Literature</span></li>
+          <li><span>Studying</span><span>M.Ed, Educational Technology (NOUN)</span></li>
+          <li><span>First degree</span><span>B.A. Ed, English Language</span></li>
+          <li><span>Registered with</span><span>TRCN</span></li>
+          <li><span>Based in</span><span>Akure, Ondo State, Nigeria</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" style="background:var(--paper-2);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">the long version</span>
+        <h2>Every role, in order</h2>
+        <p>The full record — including the NYSC year and the roles held alongside teaching, not just the headline titles.</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-year">2011 —<br>2012</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>English Language Teacher</h4>
+            <span class="tl-org">ECWA Group of Schools, Akure</span>
+            <p>First classroom. Grammar, composition, spoken English — building the fundamentals in second-language learners.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2012 —<br>2013</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>National Youth Service Corps (NYSC)</h4>
+            <span class="tl-org">Akure, Ondo State</span>
+            <p>Served as English Language Tutor, Peer Education Trainer on HIV/AIDS prevention and life skills, and Community Development Service Coordinator — road maintenance and environmental sanitation projects alongside teaching.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2013 —<br>2014</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>English Language Teacher</h4>
+            <span class="tl-org">Best Solution Universal College, Akure</span>
+            <p>Continued classroom teaching, with a growing focus on assessment and identifying learning gaps early.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2014 —<br>2018</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>English Language Teacher</h4>
+            <span class="tl-org">ECWA Group of Schools, Akure</span>
+            <p>Returned to ECWA, teaching grammar, writing, comprehension and spoken English, and preparing students for internal and external examinations.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2016 —<br>2018</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>Vice Principal (Academics)</h4>
+            <span class="tl-org">ECWA Group of Schools, Akure</span>
+            <p>First formal leadership role, held alongside teaching — supervising exams, reviewing lesson notes, and supporting academic standards school-wide.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2018 —<br>2019</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>English Language Teacher</h4>
+            <span class="tl-org">Mabest Academy, Akure</span>
+            <p>Joined Mabest Academy, focusing on grammar, writing and reading comprehension.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2019 —<br>2021</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>Head of Languages Department</h4>
+            <span class="tl-org">Mabest Academy, Akure</span>
+            <p>Led curriculum planning and teacher supervision across the department, and began mentoring newer teachers directly.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2021 —<br>2022</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>IGCSE English Language &amp; Literature Teacher</h4>
+            <span class="tl-org">Olashore International School</span>
+            <p>A year in a boarding-school exchange programme, preparing students for Cambridge IGCSE examinations.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2022 —<br>present</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>IGCSE English First Language &amp; Literature Teacher</h4>
+            <span class="tl-org">Mabest Academy, Akure</span>
+            <p>Returned to Mabest Academy in the classroom, a role I've held continuously alongside every leadership position since.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2022 —<br>2023</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>Assistant Head of School II</h4>
+            <span class="tl-org">Mabest Academy, Akure</span>
+            <p>Deputised for the Head of School, taking on wider academic and administrative responsibility ahead of stepping into the top role.</p>
+          </div>
+        </div>
+        <div class="tl-item current reveal">
+          <div class="tl-year">2023 —<br>present</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>Head of Schools</h4>
+            <span class="tl-org">Mabest Academy &amp; Mabest Elementary, Akure</span>
+            <p>Strategic and academic leadership across 800+ students and 150 staff — CPD, mentorship, digital adoption and school improvement — while still teaching IGCSE English myself.</p>
+            <span class="tl-tag">current</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS AREAS -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">what I work on</span>
+        <h2>Six areas, one thread</h2>
+        <p>Different names for the same underlying job: making schools more effective for the people inside them.</p>
+      </div>
+      <div class="subjects reveal">
+        <div class="subject">
+          <span class="period">Leadership</span>
+          <div><h4>School Leadership &amp; Improvement</h4><p>Strategic direction, operations and academic quality across a full school community.</p></div>
+        </div>
+        <div class="subject">
+          <span class="period">People</span>
+          <div><h4>Teacher Development</h4><p>Structured CPD, mentorship and professional learning that changes classroom practice.</p></div>
+        </div>
+        <div class="subject">
+          <span class="period">Tools</span>
+          <div><h4>Educational Technology</h4><p>Selecting and embedding digital tools that genuinely reduce friction for teachers and students.</p></div>
+        </div>
+        <div class="subject">
+          <span class="period">Research</span>
+          <div><h4>AI in Education</h4><p>Exploring responsible AI use, AI literacy and authentic assessment in education.</p></div>
+        </div>
+        <div class="subject">
+          <span class="period">Systems</span>
+          <div><h4>Digital Transformation</h4><p>Moving school administration — from record-keeping to payments — onto more accountable digital systems.</p></div>
+        </div>
+        <div class="subject">
+          <span class="period">Evidence</span>
+          <div><h4>Data-Informed Decisions</h4><p>Using performance data to guide teaching strategy rather than reacting after results are in.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="education"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">lifelong learning</span><h2>Education &amp; academic development</h2></div><div class="subjects reveal"><article class="subject"><span class="period">2024–present · In progress</span><div><h4>M.Ed. Educational Technology</h4><p>National Open University of Nigeria.</p></div></article><article class="subject"><span class="period">Completed 2010</span><div><h4>B.A.Ed. English Language Education</h4><p>Adeyemi College of Education.</p></div></article><article class="subject"><span class="period">2026 · In progress</span><div><h4>PathwayConnect — BYU-Pathway Worldwide</h4><p>Life Skills, Professional Skills, University Skills and Introduction to TESOL coursework.</p></div></article></div></div></section>
+<section id="teaching"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">in the classroom</span><h2>Teaching &amp; student development</h2></div><div class="subjects reveal"><article class="subject"><span class="period">Cambridge</span><div><h4>IGCSE English &amp; Literature</h4><p>Critical reading, textual analysis, structured writing and examination preparation.</p></div></article><article class="subject"><span class="period">Language proficiency</span><div><h4>IELTS preparation</h4><p>Personalised revision, timed practice, formative assessment and targeted feedback.</p></div></article><article class="subject"><span class="period">Online learning</span><div><h4>English tutoring</h4><p>Supporting UK-based learners with reading, grammar, creative writing and literature.</p></div></article><article class="subject"><span class="period">Pedagogy</span><div><h4>Learner-centred instruction</h4><p>Differentiated practice, clear learning objectives and constructive feedback.</p></div></article><article class="subject"><span class="period">Pastoral support</span><div><h4>Student mentoring</h4><p>Structured mentoring and follow-up to support academic and personal development.</p></div></article><article class="subject"><span class="period">Professional learning</span><div><h4>Teacher development</h4><p>Lesson reviews, instructional supervision and termly CPD.</p></div></article></div><div class="philosophy"><h3>My teaching philosophy</h3><p>I believe learners develop confidence through meaningful practice, clear guidance and constructive feedback. I aim to create an inclusive classroom where students actively use language, reflect on their progress and take increasing responsibility for their learning. Technology should serve these learning goals, not replace the human relationships that make education meaningful.</p></div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">from ideas to practice</span><h2>Selected projects &amp; digital innovation</h2></div><div class="subjects reveal"><article class="subject"><span class="period">Research intervention</span><div><h4>ULearn Hub</h4><p>Structured six-week English grammar intervention, including pre- and post-assessment. <a href="https://ulearn-hub.web.app" target="_blank" rel="noopener">Visit platform</a>.</p></div></article><article class="subject"><span class="period">Assessment</span><div><h4>Ige Assignment Hub</h4><p>Digital assignment management, assessment and personalised feedback; ongoing development.</p></div></article><article class="subject"><span class="period">Operations</span><div><h4>Electronic tuck-shop system</h4><p>Digitised purchasing to improve transaction tracking and accountability.</p></div></article><article class="subject"><span class="period">Mentoring</span><div><h4>Mentor–Mentee Programme</h4><p>Strengthened structured monitoring and follow-up; estimated 20% improvement in programme effectiveness.</p></div></article><article class="subject"><span class="period">School systems</span><div><h4>Digital administration</h4><p>Experience with digital results management, student records and alumni tracking.</p></div></article></div></div></section>
+
+  <!-- RESEARCH SPOTLIGHT -->
+  <section id="research" class="dark">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">current research</span>
+        <h2>How can digital learning platforms support English Language achievement?</h2>
+        <p>My M.Ed research, undertaken through the National Open University of Nigeria, looks past the hype to the classroom.</p>
+      </div>
+      <div class="research-card reveal">
+        <div class="research-side">
+          <span class="eyebrow">M.Ed, Educational Technology</span>
+          <h3>Effect of Digital Learning Platforms on Secondary School Students’ Academic Performance in English Language in Ondo State, Nigeria.</h3>
+          <span class="status">National Open University of Nigeria · 2024 – 2026 · in progress</span>
+        </div>
+        <div class="research-main">
+          <p>The study investigates the effect of digital learning platforms on secondary school students’ academic performance in English Language, with a focus on grammar instruction. ULearn Hub is a researcher-developed platform designed for the experimental intervention. Research findings are not yet reported.</p>
+          <ul>
+            <li>Grounded in over 14 years of professional experience in education.</li>
+            <li>Sits alongside earlier undergraduate research into why students in Akure South underperformed in English Language.</li>
+            <li>Aims to inform technology-supported teaching and learning.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" style="background:var(--ink); padding-top:0;">
+    <div class="wrap" style="padding-top:0;">
+      <div class="section-head reveal" style="color:var(--chalk);">
+        <span class="eyebrow" style="color:var(--brass-soft);">credentials</span>
+        <h2 style="color:var(--chalk);">Certifications &amp; registration</h2>
+        <p style="color:#C7D3CA;">Ongoing professional development, mostly through the British Council, plus formal registration to teach.</p>
+      </div>
+      <div class="cert-wall reveal">
+        <div class="cert"><div class="ring">TRCN</div><p>Registered Teacher, Teachers Registration Council of Nigeria</p></div>
+        <div class="cert"><div class="ring">LM</div><p>Leadership Management, Certificate of Completion</p></div>
+        <div class="cert"><div class="ring">CP</div><p>Understanding Child Protection, British Council</p></div>
+        <div class="cert"><div class="ring">LP</div><p>Understanding Lesson Planning, British Council</p></div>
+        <div class="cert"><div class="ring">LM1</div><p>Understanding Lesson Management, British Council</p></div>
+        <div class="cert"><div class="ring">AfL</div><p>Engaging with Assessment for Learning, British Council</p></div>
+        <div class="cert"><div class="ring">CW</div><p>Engaging with Learner Technologies: Cyber Wellbeing</p></div>
+        <div class="cert"><div class="ring">PD</div><p>Engaging with Professional Development: Keeping Up to Date</p></div>
+        <div class="cert"><div class="ring">AI</div><p>AI Made Simple — 5-Day Practical AI Training, Steola Innovation &amp; Saffire Charity Foundation, August 2026</p></div>
+        <div class="cert"><div class="ring">CEI</div><p>Cybersmart Educators Initiative 2.0, Leviedu, 2026</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap reveal">
+      <span class="eyebrow">let's talk</span>
+      <h2 style="margin-top:14px;">Working on school improvement, teacher development or AI in education? I'd like to hear about it.</h2>
+      <div class="contact-links">
+        <a href="mailto:igeolatunjoye@gmail.com" class="clink primary">igeolatunjoye@gmail.com</a>
+        <a href="https://www.linkedin.com/in/olatunjoye-ige" target="_blank" rel="noopener" class="clink">LinkedIn ↗</a>
+        <a href="tel:+2347065055124" class="clink">0706 505 5124</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; width:100%;">
+      <span>© 2026 Olatunjoye Ige · Akure, Nigeria</span>
+      <span>Head of Schools · Mabest Academy &amp; Mabest Elementary</span>
+    </div>
+  </footer>
+
+</main>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in'); entry.target.style.opacity='1';
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => { el.style.opacity='0'; observer.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
