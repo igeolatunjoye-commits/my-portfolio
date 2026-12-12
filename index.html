@@ -366,8 +366,30 @@
   }
 
   /* reveal on scroll */
-  .reveal{opacity:1; transform:translateY(14px); transition:opacity 0.6s ease, transform 0.6s ease;}
+  .reveal{opacity:1; transform:none; transition:opacity 0.6s ease, transform 0.6s ease;}
   .reveal.in{opacity:1; transform:translateY(0);}
+
+/* Responsive portfolio refresh */
+.hero{padding:64px 0 68px;}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:54px;align-items:center;margin-bottom:38px;}
+.hero h1{max-width:19ch;font-size:clamp(2.1rem,4.4vw,3.5rem);}
+.hero-kicker{font-size:.74rem;line-height:1.5;}
+.hero-actions{margin-bottom:0;gap:10px;}
+.hero-actions a{padding:11px 17px;}
+.hero-profile{margin:0;padding:20px;background:var(--chalk);border:1px solid var(--line-light);border-radius:8px;box-shadow:0 16px 40px rgba(28,46,35,.09);text-align:center;}
+.hero-profile img{width:100%;height:clamp(240px,30vw,350px);object-fit:cover;object-position:center 30%;border-radius:4px;}
+.hero-profile figcaption{padding:17px 4px 4px;}
+.hero-profile strong{display:block;font-family:'Fraunces',serif;font-size:1.4rem;line-height:1.25;}
+.hero-profile p{margin:8px 0 0;font-size:.88rem;color:var(--slate);}
+.hero-profile .profile-label{font-family:'IBM Plex Mono',monospace;color:var(--brass-dark);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;}
+.margin-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+.mstat{margin:0;padding:0 12px 0 0;}
+nav{gap:18px;}.nav-links{gap:15px;font-size:.84rem;}.brand{white-space:nowrap;}
+section[id]{scroll-margin-top:85px;}
+.philosophy{margin-top:30px;padding:26px;border-left:3px solid var(--brass);background:var(--paper-2);}
+.philosophy h3{font-family:'Fraunces',serif;margin:0 0 10px;}.philosophy p{margin:0;color:var(--slate);}
+@media(max-width:1050px){.nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:18px 28px;gap:14px;display:none;border-bottom:1px solid var(--line-light);max-height:75vh;overflow:auto;}.nav-links.open{display:flex;}.menu-btn{display:flex;}.nav-cta{display:none;}.mobile-cta{display:block;}}
+@media(max-width:760px){.hero{padding:40px 0;}.hero-layout{grid-template-columns:1fr;gap:28px;}.hero-profile{max-width:400px;width:100%;margin:auto;}.hero-profile img{height:340px;max-height:85vw;}.margin-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.mstat{border-right:0;border-bottom:1px solid var(--line-light);padding-bottom:12px;}.hero h1{max-width:none;}}
 </style>
 </head>
 <body>
@@ -399,18 +421,23 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <div class="hero-kicker"><span class="dot"></span> Akure, Nigeria — Head of Schools, Mabest Academy &amp; Mabest Elementary</div>
+      <div class="hero-layout"><div class="hero-copy"><div class="hero-kicker"><span class="dot"></span> Akure, Nigeria — Head of Schools, Mabest Academy &amp; Mabest Elementary</div>
       <h1>Leading schools. <span class="mark">Transforming learning.</span></h1>
       <span class="hero-note">teaching with purpose, innovating responsibly →</span>
       <p class="hero-lede">I am an educational leader, practising English Language and Literature educator and Educational Technology researcher with over 14 years of professional experience. My work connects classroom teaching, student mentoring, teacher development and purposeful digital innovation.</p>
       <div class="hero-actions">
-        <a href="#journey" class="btn-primary">See the journey</a>
-        <a href="#research" class="btn-ghost">Read the research</a>
+        <a href="#teaching" class="btn-primary">Explore my work</a>
+        <a href="https://www.linkedin.com/in/olatunjoye-ige" target="_blank" rel="noopener" class="btn-ghost">LinkedIn ↗</a>
       </div>
+      </div>
+      <figure class="hero-profile">
+        <img src="olatunjoye-portrait.png" alt="Professional portrait of Ige Olatunjoye Emmanuel" fetchpriority="high">
+        <figcaption><span class="profile-label">Educator · Leader · Researcher</span><strong>Ige Olatunjoye Emmanuel</strong><p>Principal / Head of Schools<br>Mabest Academy &amp; Mabest Elementary</p></figcaption>
+      </figure></div>
       <div class="margin-stats">
         <div class="mstat"><b>800+</b><span>students across both schools</span></div>
         <div class="mstat"><b>150</b><span>staff under academic leadership</span></div>
-        <div class="mstat"><b>~20%</b><span>lift in mentor-mentee effectiveness</span></div>
+        <div class="mstat"><b>TRCN</b><span>registered teacher</span></div>
         <div class="mstat"><b>14+ yrs</b><span>experience in education</span></div>
       </div>
     </div>
@@ -595,7 +622,7 @@
   </section>
 
 <section id="education"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">lifelong learning</span><h2>Education &amp; academic development</h2></div><div class="subjects reveal"><article class="subject"><span class="period">2024–present · In progress</span><div><h4>M.Ed. Educational Technology</h4><p>National Open University of Nigeria.</p></div></article><article class="subject"><span class="period">Completed 2010</span><div><h4>B.A.Ed. English Language Education</h4><p>Adeyemi College of Education.</p></div></article><article class="subject"><span class="period">2026 · In progress</span><div><h4>PathwayConnect — BYU-Pathway Worldwide</h4><p>Life Skills, Professional Skills, University Skills and Introduction to TESOL coursework.</p></div></article></div></div></section>
-<section id="teaching"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">in the classroom</span><h2>Teaching &amp; student development</h2></div><div class="subjects reveal"><article class="subject"><span class="period">Cambridge</span><div><h4>IGCSE English &amp; Literature</h4><p>Critical reading, textual analysis, structured writing and examination preparation.</p></div></article><article class="subject"><span class="period">Language proficiency</span><div><h4>IELTS preparation</h4><p>Personalised revision, timed practice, formative assessment and targeted feedback.</p></div></article><article class="subject"><span class="period">Online learning</span><div><h4>English tutoring</h4><p>Supporting UK-based learners with reading, grammar, creative writing and literature.</p></div></article><article class="subject"><span class="period">Pedagogy</span><div><h4>Learner-centred instruction</h4><p>Differentiated practice, clear learning objectives and constructive feedback.</p></div></article><article class="subject"><span class="period">Pastoral support</span><div><h4>Student mentoring</h4><p>Structured mentoring and follow-up to support academic and personal development.</p></div></article><article class="subject"><span class="period">Professional learning</span><div><h4>Teacher development</h4><p>Lesson reviews, instructional supervision and termly CPD.</p></div></article></div></div></section>
+<section id="teaching"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">in the classroom</span><h2>Teaching &amp; student development</h2></div><div class="subjects reveal"><article class="subject"><span class="period">Cambridge</span><div><h4>IGCSE English &amp; Literature</h4><p>Critical reading, textual analysis, structured writing and examination preparation.</p></div></article><article class="subject"><span class="period">Language proficiency</span><div><h4>IELTS preparation</h4><p>Personalised revision, timed practice, formative assessment and targeted feedback.</p></div></article><article class="subject"><span class="period">Online learning</span><div><h4>English tutoring</h4><p>Supporting UK-based learners with reading, grammar, creative writing and literature.</p></div></article><article class="subject"><span class="period">Pedagogy</span><div><h4>Learner-centred instruction</h4><p>Differentiated practice, clear learning objectives and constructive feedback.</p></div></article><article class="subject"><span class="period">Pastoral support</span><div><h4>Student mentoring</h4><p>Structured mentoring and follow-up to support academic and personal development.</p></div></article><article class="subject"><span class="period">Professional learning</span><div><h4>Teacher development</h4><p>Lesson reviews, instructional supervision and termly CPD.</p></div></article></div><div class="philosophy"><h3>My teaching philosophy</h3><p>I believe learners develop confidence through meaningful practice, clear guidance and constructive feedback. I aim to create an inclusive classroom where students actively use language, reflect on their progress and take increasing responsibility for their learning. Technology should serve these learning goals, not replace the human relationships that make education meaningful.</p></div></div></section>
 <section id="projects"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">from ideas to practice</span><h2>Selected projects &amp; digital innovation</h2></div><div class="subjects reveal"><article class="subject"><span class="period">Research intervention</span><div><h4>ULearn Hub</h4><p>Structured six-week English grammar intervention, including pre- and post-assessment. <a href="https://ulearn-hub.web.app" target="_blank" rel="noopener">Visit platform</a>.</p></div></article><article class="subject"><span class="period">Assessment</span><div><h4>Ige Assignment Hub</h4><p>Digital assignment management, assessment and personalised feedback; ongoing development.</p></div></article><article class="subject"><span class="period">Operations</span><div><h4>Electronic tuck-shop system</h4><p>Digitised purchasing to improve transaction tracking and accountability.</p></div></article><article class="subject"><span class="period">Mentoring</span><div><h4>Mentor–Mentee Programme</h4><p>Strengthened structured monitoring and follow-up; estimated 20% improvement in programme effectiveness.</p></div></article><article class="subject"><span class="period">School systems</span><div><h4>Digital administration</h4><p>Experience with digital results management, student records and alumni tracking.</p></div></article></div></div></section>
 
   <!-- RESEARCH SPOTLIGHT -->
