@@ -3,11 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Olatunjoye Ige — Education Leader &amp; EdTech Researcher</title>
-<meta name="description" content="Olatunjoye Ige — Head of Schools at Mabest Academy and Mabest Elementary, English educator and educational technology researcher based in Akure, Nigeria.">
-<meta property="og:title" content="Olatunjoye Ige — Education Leader & EdTech Researcher">
-<meta property="og:description" content="Over 14 years in education, school leadership and digital learning innovation.">
+<title>Ige Olatunjoye Emmanuel | Education Leader, English Educator &amp; EdTech Researcher</title>
+<meta name="description" content="Education leader, English Language and Literature educator, Cambridge IGCSE and IELTS instructor, and Educational Technology researcher with over 14 years of professional experience.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://igeolatunjoye-commits.github.io/my-portfolio/">
+<meta property="og:title" content="Ige Olatunjoye Emmanuel | Education Leader, English Educator &amp; EdTech Researcher">
+<meta property="og:description" content="Education leader, English Language and Literature educator, Cambridge IGCSE and IELTS instructor, and Educational Technology researcher with over 14 years of professional experience.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://igeolatunjoye-commits.github.io/my-portfolio/">
+<meta property="og:image" content="https://igeolatunjoye-commits.github.io/my-portfolio/olatunjoye-portrait.png">
+<meta property="og:image:alt" content="Professional portrait of Ige Olatunjoye Emmanuel">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ige Olatunjoye Emmanuel | Education Leader, English Educator &amp; EdTech Researcher">
+<meta name="twitter:description" content="Education leader, English Language and Literature educator, Cambridge IGCSE and IELTS instructor, and Educational Technology researcher with over 14 years of professional experience.">
+<meta name="twitter:image" content="https://igeolatunjoye-commits.github.io/my-portfolio/olatunjoye-portrait.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://igeolatunjoye-commits.github.io/my-portfolio/", "mainEntity": {"@type": "Person", "name": "Ige Olatunjoye Emmanuel", "alternateName": "Olatunjoye Ige", "url": "https://igeolatunjoye-commits.github.io/my-portfolio/", "image": "https://igeolatunjoye-commits.github.io/my-portfolio/olatunjoye-portrait.png", "jobTitle": "Head of Schools", "sameAs": ["https://www.linkedin.com/in/olatunjoye-ige"], "knowsAbout": ["English Language Education", "English Literature", "Educational Technology", "School Leadership"]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -411,14 +421,17 @@ section[id]{scroll-margin-top:85px;}
   .project-card .project-note{border-top:1px solid var(--line-light);padding-top:12px;margin-top:auto;font-size:.84rem;}
   .project-card a{font-weight:600;color:var(--ink);align-self:flex-start;}
   @media(max-width:680px){.project-grid{grid-template-columns:1fr;}.project-card{padding:20px;}}
+.skip-link{position:fixed;top:8px;left:8px;z-index:9999;padding:12px;background:var(--chalk);color:var(--ink);transform:translateY(-150%);}
+.skip-link:focus{transform:translateY(0);}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to main content</a>
 
 <header class="site">
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="#top" class="brand">Olatunjoye <span>Ige</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="menu-btn" id="menuBtn" aria-controls="navLinks" aria-label="Toggle navigation" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="navLinks">
@@ -439,7 +452,7 @@ section[id]{scroll-margin-top:85px;}
   </nav>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
   <!-- HERO -->
   <section class="hero">
@@ -479,7 +492,7 @@ section[id]{scroll-margin-top:85px;}
       </div>
       <div class="seal">
         <div class="seal-photo">
-          <img src="olatunjoye-portrait.png" alt="Portrait of Olatunjoye Ige">
+          <img src="olatunjoye-portrait.png" alt="Portrait of Olatunjoye Ige" loading="lazy" decoding="async">
           <span class="clip" aria-hidden="true"></span>
         </div>
         <h3>At a glance</h3>
@@ -753,6 +766,13 @@ section[id]{scroll-margin-top:85px;}
   menuBtn.addEventListener('click', () => {
     const isOpen = navLinks.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', isOpen);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && navLinks.classList.contains('open')) {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.focus();
+    }
   });
   navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
     navLinks.classList.remove('open');
